@@ -1,4 +1,3 @@
-# Commands - /Time
 ## Explanation:
 - You can do /time to open a gui or you can do /time [<day:noon:night>]. If you do use the gui, you can select a certain world also if would like.
 
